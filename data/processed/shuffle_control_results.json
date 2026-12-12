@@ -1,0 +1,279 @@
+{
+  "dataset": "DroneCrowd",
+  "num_sequences": 142,
+  "shuffle_seeds": 10,
+  "results": {
+    "all": {
+      "ordered": {
+        "temporal_trend": {
+          "correct": 142,
+          "total": 142,
+          "accuracy_pct": 100.0
+        },
+        "temporal_localization": {
+          "correct": 142,
+          "total": 142,
+          "accuracy_pct": 100.0
+        },
+        "temporal_comparison": {
+          "correct": 142,
+          "total": 142,
+          "accuracy_pct": 100.0
+        },
+        "static_control_max": {
+          "correct": 142,
+          "total": 142,
+          "accuracy_pct": 100.0
+        }
+      },
+      "reversed": {
+        "temporal_trend": {
+          "correct": 14,
+          "total": 142,
+          "accuracy_pct": 9.86
+        },
+        "temporal_localization": {
+          "correct": 25,
+          "total": 142,
+          "accuracy_pct": 17.61
+        },
+        "temporal_comparison": {
+          "correct": 28,
+          "total": 142,
+          "accuracy_pct": 19.72
+        },
+        "static_control_max": {
+          "correct": 142,
+          "total": 142,
+          "accuracy_pct": 100.0
+        }
+      },
+      "shuffled": {
+        "temporal_trend": {
+          "correct": 589,
+          "total": 1420,
+          "accuracy_pct": 41.48
+        },
+        "temporal_localization": {
+          "correct": 974,
+          "total": 1420,
+          "accuracy_pct": 68.59
+        },
+        "temporal_comparison": {
+          "correct": 493,
+          "total": 1420,
+          "accuracy_pct": 34.72
+        },
+        "static_control_max": {
+          "correct": 1420,
+          "total": 1420,
+          "accuracy_pct": 100.0
+        }
+      }
+    },
+    "train_data": {
+      "ordered": {
+        "temporal_trend": {
+          "correct": 82,
+          "total": 82,
+          "accuracy_pct": 100.0
+        },
+        "temporal_localization": {
+          "correct": 82,
+          "total": 82,
+          "accuracy_pct": 100.0
+        },
+        "temporal_comparison": {
+          "correct": 82,
+          "total": 82,
+          "accuracy_pct": 100.0
+        },
+        "static_control_max": {
+          "correct": 82,
+          "total": 82,
+          "accuracy_pct": 100.0
+        }
+      },
+      "reversed": {
+        "temporal_trend": {
+          "correct": 1,
+          "total": 82,
+          "accuracy_pct": 1.22
+        },
+        "temporal_localization": {
+          "correct": 4,
+          "total": 82,
+          "accuracy_pct": 4.88
+        },
+        "temporal_comparison": {
+          "correct": 5,
+          "total": 82,
+          "accuracy_pct": 6.1
+        },
+        "static_control_max": {
+          "correct": 82,
+          "total": 82,
+          "accuracy_pct": 100.0
+        }
+      },
+      "shuffled": {
+        "temporal_trend": {
+          "correct": 330,
+          "total": 820,
+          "accuracy_pct": 40.24
+        },
+        "temporal_localization": {
+          "correct": 539,
+          "total": 820,
+          "accuracy_pct": 65.73
+        },
+        "temporal_comparison": {
+          "correct": 200,
+          "total": 820,
+          "accuracy_pct": 24.39
+        },
+        "static_control_max": {
+          "correct": 820,
+          "total": 820,
+          "accuracy_pct": 100.0
+        }
+      }
+    },
+    "val_data": {
+      "ordered": {
+        "temporal_trend": {
+          "correct": 30,
+          "total": 30,
+          "accuracy_pct": 100.0
+        },
+        "temporal_localization": {
+          "correct": 30,
+          "total": 30,
+          "accuracy_pct": 100.0
+        },
+        "temporal_comparison": {
+          "correct": 30,
+          "total": 30,
+          "accuracy_pct": 100.0
+        },
+        "static_control_max": {
+          "correct": 30,
+          "total": 30,
+          "accuracy_pct": 100.0
+        }
+      },
+      "reversed": {
+        "temporal_trend": {
+          "correct": 13,
+          "total": 30,
+          "accuracy_pct": 43.33
+        },
+        "temporal_localization": {
+          "correct": 19,
+          "total": 30,
+          "accuracy_pct": 63.33
+        },
+        "temporal_comparison": {
+          "correct": 20,
+          "total": 30,
+          "accuracy_pct": 66.67
+        },
+        "static_control_max": {
+          "correct": 30,
+          "total": 30,
+          "accuracy_pct": 100.0
+        }
+      },
+      "shuffled": {
+        "temporal_trend": {
+          "correct": 154,
+          "total": 300,
+          "accuracy_pct": 51.33
+        },
+        "temporal_localization": {
+          "correct": 237,
+          "total": 300,
+          "accuracy_pct": 79.0
+        },
+        "temporal_comparison": {
+          "correct": 218,
+          "total": 300,
+          "accuracy_pct": 72.67
+        },
+        "static_control_max": {
+          "correct": 300,
+          "total": 300,
+          "accuracy_pct": 100.0
+        }
+      }
+    },
+    "test_data": {
+      "ordered": {
+        "temporal_trend": {
+          "correct": 30,
+          "total": 30,
+          "accuracy_pct": 100.0
+        },
+        "temporal_localization": {
+          "correct": 30,
+          "total": 30,
+          "accuracy_pct": 100.0
+        },
+        "temporal_comparison": {
+          "correct": 30,
+          "total": 30,
+          "accuracy_pct": 100.0
+        },
+        "static_control_max": {
+          "correct": 30,
+          "total": 30,
+          "accuracy_pct": 100.0
+        }
+      },
+      "reversed": {
+        "temporal_trend": {
+          "correct": 0,
+          "total": 30,
+          "accuracy_pct": 0.0
+        },
+        "temporal_localization": {
+          "correct": 2,
+          "total": 30,
+          "accuracy_pct": 6.67
+        },
+        "temporal_comparison": {
+          "correct": 3,
+          "total": 30,
+          "accuracy_pct": 10.0
+        },
+        "static_control_max": {
+          "correct": 30,
+          "total": 30,
+          "accuracy_pct": 100.0
+        }
+      },
+      "shuffled": {
+        "temporal_trend": {
+          "correct": 105,
+          "total": 300,
+          "accuracy_pct": 35.0
+        },
+        "temporal_localization": {
+          "correct": 198,
+          "total": 300,
+          "accuracy_pct": 66.0
+        },
+        "temporal_comparison": {
+          "correct": 75,
+          "total": 300,
+          "accuracy_pct": 25.0
+        },
+        "static_control_max": {
+          "correct": 300,
+          "total": 300,
+          "accuracy_pct": 100.0
+        }
+      }
+    }
+  }
+}

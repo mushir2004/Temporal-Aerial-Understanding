@@ -1,0 +1,684 @@
+{
+  "dataset": "DroneCrowd (test_data)",
+  "num_sequences": 30,
+  "vlm_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "llm_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "summary": {
+    "raw_vlm": {
+      "temporal_trend": {
+        "correct": 0,
+        "total": 30,
+        "accuracy_pct": 0.0
+      },
+      "temporal_localization": {
+        "correct": 18,
+        "total": 30,
+        "accuracy_pct": 60.0
+      },
+      "temporal_comparison": {
+        "correct": 2,
+        "total": 30,
+        "accuracy_pct": 6.67
+      },
+      "static_control_max": {
+        "correct": 0,
+        "total": 30,
+        "accuracy_pct": 0.0
+      }
+    },
+    "metadata_llm": {
+      "temporal_trend": {
+        "correct": 17,
+        "total": 30,
+        "accuracy_pct": 56.67
+      },
+      "temporal_localization": {
+        "correct": 16,
+        "total": 30,
+        "accuracy_pct": 53.33
+      },
+      "temporal_comparison": {
+        "correct": 15,
+        "total": 30,
+        "accuracy_pct": 50.0
+      },
+      "static_control_max": {
+        "correct": 1,
+        "total": 30,
+        "accuracy_pct": 3.33
+      }
+    }
+  },
+  "logs": [
+    {
+      "sequence_id": "00011",
+      "ground_truth": {
+        "temporal_trend": "shrank",
+        "temporal_localization": "first half",
+        "temporal_comparison": "higher in the first half",
+        "static_control_max": "214"
+      },
+      "raw_vlm": {
+        "temporal_trend": "remained stable",
+        "temporal_localization": "first half",
+        "temporal_comparison": "equal in both halves",
+        "static_control_max": 0
+      },
+      "metadata_llm": {
+        "temporal_trend": "shrank",
+        "temporal_localization": "first half",
+        "temporal_comparison": "higher in the first half",
+        "static_control_max": 44
+      }
+    },
+    {
+      "sequence_id": "00015",
+      "ground_truth": {
+        "temporal_trend": "shrank",
+        "temporal_localization": "first half",
+        "temporal_comparison": "higher in the first half",
+        "static_control_max": "156"
+      },
+      "raw_vlm": {
+        "temporal_trend": "remained stable",
+        "temporal_localization": "first half",
+        "temporal_comparison": "equal in both halves",
+        "static_control_max": 0
+      },
+      "metadata_llm": {
+        "temporal_trend": "remained stable",
+        "temporal_localization": "second half",
+        "temporal_comparison": "higher in the second half",
+        "static_control_max": 31
+      }
+    },
+    {
+      "sequence_id": "00016",
+      "ground_truth": {
+        "temporal_trend": "grew",
+        "temporal_localization": "second half",
+        "temporal_comparison": "higher in the second half",
+        "static_control_max": "156"
+      },
+      "raw_vlm": {
+        "temporal_trend": "remained stable",
+        "temporal_localization": "first half",
+        "temporal_comparison": "equal in both halves",
+        "static_control_max": 12
+      },
+      "metadata_llm": {
+        "temporal_trend": "grew",
+        "temporal_localization": "first half",
+        "temporal_comparison": "higher in the second half",
+        "static_control_max": 34
+      }
+    },
+    {
+      "sequence_id": "00017",
+      "ground_truth": {
+        "temporal_trend": "grew",
+        "temporal_localization": "second half",
+        "temporal_comparison": "higher in the second half",
+        "static_control_max": "164"
+      },
+      "raw_vlm": {
+        "temporal_trend": "remained stable",
+        "temporal_localization": "first half",
+        "temporal_comparison": "equal in both halves",
+        "static_control_max": 100
+      },
+      "metadata_llm": {
+        "temporal_trend": "grew",
+        "temporal_localization": "second half",
+        "temporal_comparison": "higher in the second half",
+        "static_control_max": 141
+      }
+    },
+    {
+      "sequence_id": "00018",
+      "ground_truth": {
+        "temporal_trend": "grew",
+        "temporal_localization": "second half",
+        "temporal_comparison": "higher in the second half",
+        "static_control_max": "148"
+      },
+      "raw_vlm": {
+        "temporal_trend": "remained stable",
+        "temporal_localization": "first half",
+        "temporal_comparison": "equal in both halves",
+        "static_control_max": 100
+      },
+      "metadata_llm": {
+        "temporal_trend": "grew",
+        "temporal_localization": "second half",
+        "temporal_comparison": "higher in the second half",
+        "static_control_max": 130
+      }
+    },
+    {
+      "sequence_id": "00022",
+      "ground_truth": {
+        "temporal_trend": "shrank",
+        "temporal_localization": "second half",
+        "temporal_comparison": "higher in the first half",
+        "static_control_max": "251"
+      },
+      "raw_vlm": {
+        "temporal_trend": "grew",
+        "temporal_localization": "second half",
+        "temporal_comparison": "higher in the second half",
+        "static_control_max": 100
+      },
+      "metadata_llm": {
+        "temporal_trend": "grew",
+        "temporal_localization": "second half",
+        "temporal_comparison": "higher in the second half",
+        "static_control_max": 25
+      }
+    },
+    {
+      "sequence_id": "00023",
+      "ground_truth": {
+        "temporal_trend": "grew",
+        "temporal_localization": "second half",
+        "temporal_comparison": "higher in the second half",
+        "static_control_max": "267"
+      },
+      "raw_vlm": {
+        "temporal_trend": "remained stable",
+        "temporal_localization": "first half",
+        "temporal_comparison": "equal in both halves",
+        "static_control_max": 100
+      },
+      "metadata_llm": {
+        "temporal_trend": "shrank",
+        "temporal_localization": "first half",
+        "temporal_comparison": "higher in the first half",
+        "static_control_max": 28
+      }
+    },
+    {
+      "sequence_id": "00024",
+      "ground_truth": {
+        "temporal_trend": "grew",
+        "temporal_localization": "second half",
+        "temporal_comparison": "higher in the second half",
+        "static_control_max": "221"
+      },
+      "raw_vlm": {
+        "temporal_trend": "remained stable",
+        "temporal_localization": "first half",
+        "temporal_comparison": "equal in both halves",
+        "static_control_max": 100
+      },
+      "metadata_llm": {
+        "temporal_trend": "grew",
+        "temporal_localization": "second half",
+        "temporal_comparison": "higher in the second half",
+        "static_control_max": 24
+      }
+    },
+    {
+      "sequence_id": "00034",
+      "ground_truth": {
+        "temporal_trend": "shrank",
+        "temporal_localization": "first half",
+        "temporal_comparison": "higher in the first half",
+        "static_control_max": "102"
+      },
+      "raw_vlm": {
+        "temporal_trend": "remained stable",
+        "temporal_localization": "first half",
+        "temporal_comparison": "equal in both halves",
+        "static_control_max": 0
+      },
+      "metadata_llm": {
+        "temporal_trend": "shrank",
+        "temporal_localization": "first half",
+        "temporal_comparison": "higher in the first half",
+        "static_control_max": 83
+      }
+    },
+    {
+      "sequence_id": "00035",
+      "ground_truth": {
+        "temporal_trend": "shrank",
+        "temporal_localization": "first half",
+        "temporal_comparison": "higher in the first half",
+        "static_control_max": "88"
+      },
+      "raw_vlm": {
+        "temporal_trend": "remained stable",
+        "temporal_localization": "first half",
+        "temporal_comparison": "equal in both halves",
+        "static_control_max": 0
+      },
+      "metadata_llm": {
+        "temporal_trend": "shrank",
+        "temporal_localization": "first half",
+        "temporal_comparison": "higher in the first half",
+        "static_control_max": 78
+      }
+    },
+    {
+      "sequence_id": "00042",
+      "ground_truth": {
+        "temporal_trend": "grew",
+        "temporal_localization": "second half",
+        "temporal_comparison": "higher in the second half",
+        "static_control_max": "73"
+      },
+      "raw_vlm": {
+        "temporal_trend": "remained stable",
+        "temporal_localization": "first half",
+        "temporal_comparison": "equal in both halves",
+        "static_control_max": 0
+      },
+      "metadata_llm": {
+        "temporal_trend": "shrank",
+        "temporal_localization": "second half",
+        "temporal_comparison": "higher in the second half",
+        "static_control_max": 34
+      }
+    },
+    {
+      "sequence_id": "00043",
+      "ground_truth": {
+        "temporal_trend": "grew",
+        "temporal_localization": "second half",
+        "temporal_comparison": "roughly equal in both halves",
+        "static_control_max": "72"
+      },
+      "raw_vlm": {
+        "temporal_trend": "remained stable",
+        "temporal_localization": "first half",
+        "temporal_comparison": "equal in both halves",
+        "static_control_max": 0
+      },
+      "metadata_llm": {
+        "temporal_trend": "grew",
+        "temporal_localization": "second half",
+        "temporal_comparison": "higher in the second half",
+        "static_control_max": 37
+      }
+    },
+    {
+      "sequence_id": "00044",
+      "ground_truth": {
+        "temporal_trend": "grew",
+        "temporal_localization": "first half",
+        "temporal_comparison": "higher in the second half",
+        "static_control_max": "97"
+      },
+      "raw_vlm": {
+        "temporal_trend": "remained stable",
+        "temporal_localization": "first half",
+        "temporal_comparison": "equal in both halves",
+        "static_control_max": 0
+      },
+      "metadata_llm": {
+        "temporal_trend": "grew",
+        "temporal_localization": "first half",
+        "temporal_comparison": "higher in the second half",
+        "static_control_max": 34
+      }
+    },
+    {
+      "sequence_id": "00061",
+      "ground_truth": {
+        "temporal_trend": "grew",
+        "temporal_localization": "first half",
+        "temporal_comparison": "roughly equal in both halves",
+        "static_control_max": "114"
+      },
+      "raw_vlm": {
+        "temporal_trend": "remained stable",
+        "temporal_localization": "first half",
+        "temporal_comparison": "equal in both halves",
+        "static_control_max": 0
+      },
+      "metadata_llm": {
+        "temporal_trend": "grew",
+        "temporal_localization": "second half",
+        "temporal_comparison": "higher in the second half",
+        "static_control_max": 35
+      }
+    },
+    {
+      "sequence_id": "00062",
+      "ground_truth": {
+        "temporal_trend": "shrank",
+        "temporal_localization": "first half",
+        "temporal_comparison": "higher in the first half",
+        "static_control_max": "127"
+      },
+      "raw_vlm": {
+        "temporal_trend": "remained stable",
+        "temporal_localization": "first half",
+        "temporal_comparison": "equal in both halves",
+        "static_control_max": 0
+      },
+      "metadata_llm": {
+        "temporal_trend": "grew",
+        "temporal_localization": "second half",
+        "temporal_comparison": "higher in the second half",
+        "static_control_max": 30
+      }
+    },
+    {
+      "sequence_id": "00063",
+      "ground_truth": {
+        "temporal_trend": "shrank",
+        "temporal_localization": "first half",
+        "temporal_comparison": "higher in the first half",
+        "static_control_max": "121"
+      },
+      "raw_vlm": {
+        "temporal_trend": "remained stable",
+        "temporal_localization": "first half",
+        "temporal_comparison": "equal in both halves",
+        "static_control_max": 0
+      },
+      "metadata_llm": {
+        "temporal_trend": "shrank",
+        "temporal_localization": "second half",
+        "temporal_comparison": "higher in the second half",
+        "static_control_max": 34
+      }
+    },
+    {
+      "sequence_id": "00065",
+      "ground_truth": {
+        "temporal_trend": "grew",
+        "temporal_localization": "first half",
+        "temporal_comparison": "higher in the first half",
+        "static_control_max": "105"
+      },
+      "raw_vlm": {
+        "temporal_trend": "remained stable",
+        "temporal_localization": "first half",
+        "temporal_comparison": "equal in both halves",
+        "static_control_max": 0
+      },
+      "metadata_llm": {
+        "temporal_trend": "shrank",
+        "temporal_localization": "first half",
+        "temporal_comparison": "higher in the first half",
+        "static_control_max": 60
+      }
+    },
+    {
+      "sequence_id": "00069",
+      "ground_truth": {
+        "temporal_trend": "shrank",
+        "temporal_localization": "first half",
+        "temporal_comparison": "higher in the first half",
+        "static_control_max": "82"
+      },
+      "raw_vlm": {
+        "temporal_trend": "remained stable",
+        "temporal_localization": "first half",
+        "temporal_comparison": "equal in both halves",
+        "static_control_max": 0
+      },
+      "metadata_llm": {
+        "temporal_trend": "grew",
+        "temporal_localization": "first half",
+        "temporal_comparison": "higher in the first half",
+        "static_control_max": 82
+      }
+    },
+    {
+      "sequence_id": "00070",
+      "ground_truth": {
+        "temporal_trend": "shrank",
+        "temporal_localization": "first half",
+        "temporal_comparison": "higher in the first half",
+        "static_control_max": "44"
+      },
+      "raw_vlm": {
+        "temporal_trend": "remained stable",
+        "temporal_localization": "first half",
+        "temporal_comparison": "equal in both halves",
+        "static_control_max": 10
+      },
+      "metadata_llm": {
+        "temporal_trend": "shrank",
+        "temporal_localization": "first half",
+        "temporal_comparison": "higher in the first half",
+        "static_control_max": 97
+      }
+    },
+    {
+      "sequence_id": "00074",
+      "ground_truth": {
+        "temporal_trend": "grew",
+        "temporal_localization": "second half",
+        "temporal_comparison": "higher in the second half",
+        "static_control_max": "113"
+      },
+      "raw_vlm": {
+        "temporal_trend": "remained stable",
+        "temporal_localization": "first half",
+        "temporal_comparison": "equal in both halves",
+        "static_control_max": 0
+      },
+      "metadata_llm": {
+        "temporal_trend": "remained stable",
+        "temporal_localization": "first half",
+        "temporal_comparison": "higher in the first half",
+        "static_control_max": 55
+      }
+    },
+    {
+      "sequence_id": "00075",
+      "ground_truth": {
+        "temporal_trend": "shrank",
+        "temporal_localization": "first half",
+        "temporal_comparison": "higher in the first half",
+        "static_control_max": "103"
+      },
+      "raw_vlm": {
+        "temporal_trend": "remained stable",
+        "temporal_localization": "first half",
+        "temporal_comparison": "equal in both halves",
+        "static_control_max": 0
+      },
+      "metadata_llm": {
+        "temporal_trend": "grew",
+        "temporal_localization": "first half",
+        "temporal_comparison": "higher in the second half",
+        "static_control_max": 194
+      }
+    },
+    {
+      "sequence_id": "00082",
+      "ground_truth": {
+        "temporal_trend": "shrank",
+        "temporal_localization": "second half",
+        "temporal_comparison": "higher in the second half",
+        "static_control_max": "72"
+      },
+      "raw_vlm": {
+        "temporal_trend": "remained stable",
+        "temporal_localization": "first half",
+        "temporal_comparison": "equal in both halves",
+        "static_control_max": 10
+      },
+      "metadata_llm": {
+        "temporal_trend": "shrank",
+        "temporal_localization": "second half",
+        "temporal_comparison": "higher in the second half",
+        "static_control_max": 11
+      }
+    },
+    {
+      "sequence_id": "00088",
+      "ground_truth": {
+        "temporal_trend": "shrank",
+        "temporal_localization": "first half",
+        "temporal_comparison": "higher in the first half",
+        "static_control_max": "210"
+      },
+      "raw_vlm": {
+        "temporal_trend": "remained stable",
+        "temporal_localization": "first half",
+        "temporal_comparison": "equal in both halves",
+        "static_control_max": 100
+      },
+      "metadata_llm": {
+        "temporal_trend": "grew",
+        "temporal_localization": "second half",
+        "temporal_comparison": "higher in the second half",
+        "static_control_max": 120
+      }
+    },
+    {
+      "sequence_id": "00095",
+      "ground_truth": {
+        "temporal_trend": "grew",
+        "temporal_localization": "second half",
+        "temporal_comparison": "higher in the second half",
+        "static_control_max": "85"
+      },
+      "raw_vlm": {
+        "temporal_trend": "remained stable",
+        "temporal_localization": "first half",
+        "temporal_comparison": "equal in both halves",
+        "static_control_max": 12
+      },
+      "metadata_llm": {
+        "temporal_trend": "grew",
+        "temporal_localization": "first half",
+        "temporal_comparison": "higher in the first half",
+        "static_control_max": 39
+      }
+    },
+    {
+      "sequence_id": "00101",
+      "ground_truth": {
+        "temporal_trend": "shrank",
+        "temporal_localization": "first half",
+        "temporal_comparison": "higher in the first half",
+        "static_control_max": "182"
+      },
+      "raw_vlm": {
+        "temporal_trend": "remained stable",
+        "temporal_localization": "first half",
+        "temporal_comparison": "higher in the first half",
+        "static_control_max": 100
+      },
+      "metadata_llm": {
+        "temporal_trend": "shrank",
+        "temporal_localization": "second half",
+        "temporal_comparison": "higher in the second half",
+        "static_control_max": 149
+      }
+    },
+    {
+      "sequence_id": "00103",
+      "ground_truth": {
+        "temporal_trend": "grew",
+        "temporal_localization": "second half",
+        "temporal_comparison": "higher in the second half",
+        "static_control_max": "67"
+      },
+      "raw_vlm": {
+        "temporal_trend": "remained stable",
+        "temporal_localization": "second half",
+        "temporal_comparison": "higher in the second half",
+        "static_control_max": 12
+      },
+      "metadata_llm": {
+        "temporal_trend": "shrank",
+        "temporal_localization": "first half",
+        "temporal_comparison": "higher in the second half",
+        "static_control_max": 66
+      }
+    },
+    {
+      "sequence_id": "00105",
+      "ground_truth": {
+        "temporal_trend": "grew",
+        "temporal_localization": "second half",
+        "temporal_comparison": "higher in the second half",
+        "static_control_max": "198"
+      },
+      "raw_vlm": {
+        "temporal_trend": "shrank",
+        "temporal_localization": "first half",
+        "temporal_comparison": "higher in the first half",
+        "static_control_max": 1
+      },
+      "metadata_llm": {
+        "temporal_trend": "grew",
+        "temporal_localization": "first half",
+        "temporal_comparison": "higher in the first half",
+        "static_control_max": 58
+      }
+    },
+    {
+      "sequence_id": "00108",
+      "ground_truth": {
+        "temporal_trend": "shrank",
+        "temporal_localization": "first half",
+        "temporal_comparison": "roughly equal in both halves",
+        "static_control_max": "192"
+      },
+      "raw_vlm": {
+        "temporal_trend": "remained stable",
+        "temporal_localization": "first half",
+        "temporal_comparison": "equal in both halves",
+        "static_control_max": 100
+      },
+      "metadata_llm": {
+        "temporal_trend": "grew",
+        "temporal_localization": "second half",
+        "temporal_comparison": "higher in the second half",
+        "static_control_max": 67
+      }
+    },
+    {
+      "sequence_id": "00111",
+      "ground_truth": {
+        "temporal_trend": "grew",
+        "temporal_localization": "second half",
+        "temporal_comparison": "higher in the second half",
+        "static_control_max": "252"
+      },
+      "raw_vlm": {
+        "temporal_trend": "remained stable",
+        "temporal_localization": "first half",
+        "temporal_comparison": "equal in both halves",
+        "static_control_max": 100
+      },
+      "metadata_llm": {
+        "temporal_trend": "grew",
+        "temporal_localization": "second half",
+        "temporal_comparison": "higher in the second half",
+        "static_control_max": 177
+      }
+    },
+    {
+      "sequence_id": "00112",
+      "ground_truth": {
+        "temporal_trend": "shrank",
+        "temporal_localization": "first half",
+        "temporal_comparison": "higher in the first half",
+        "static_control_max": "244"
+      },
+      "raw_vlm": {
+        "temporal_trend": "remained stable",
+        "temporal_localization": "first half",
+        "temporal_comparison": "equal in both halves",
+        "static_control_max": 100
+      },
+      "metadata_llm": {
+        "temporal_trend": "grew",
+        "temporal_localization": "second half",
+        "temporal_comparison": "higher in the second half",
+        "static_control_max": 199
+      }
+    }
+  ]
+}

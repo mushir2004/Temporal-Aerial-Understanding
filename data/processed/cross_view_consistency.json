@@ -1,0 +1,692 @@
+{
+  "dataset": "MATRIX_30x30 (Line-of-Sight Multi-Drone)",
+  "num_drones": 8,
+  "drones": [
+    "Drone1",
+    "Drone2",
+    "Drone3",
+    "Drone4",
+    "Drone5",
+    "Drone6",
+    "Drone7",
+    "Drone8"
+  ],
+  "window_size_frames": 100,
+  "num_clips": 10,
+  "pairwise_drone_agreement": {
+    "temporal_trend": {
+      "matches": 100,
+      "total_comparisons": 280,
+      "agreement_rate_pct": 35.71
+    },
+    "temporal_localization": {
+      "matches": 146,
+      "total_comparisons": 280,
+      "agreement_rate_pct": 52.14
+    },
+    "temporal_comparison": {
+      "matches": 95,
+      "total_comparisons": 280,
+      "agreement_rate_pct": 33.93
+    },
+    "static_control_max": {
+      "matches": 58,
+      "total_comparisons": 280,
+      "agreement_rate_pct": 20.71
+    }
+  },
+  "drone_vs_global_3d_agreement": {
+    "temporal_trend": {
+      "matches": 11,
+      "total_comparisons": 80,
+      "agreement_rate_pct": 13.75
+    },
+    "temporal_localization": {
+      "matches": 52,
+      "total_comparisons": 80,
+      "agreement_rate_pct": 65.0
+    },
+    "temporal_comparison": {
+      "matches": 19,
+      "total_comparisons": 80,
+      "agreement_rate_pct": 23.75
+    },
+    "static_control_max": {
+      "matches": 13,
+      "total_comparisons": 80,
+      "agreement_rate_pct": 16.25
+    }
+  },
+  "clips": [
+    {
+      "clip_id": "clip_01",
+      "frame_range": [
+        0,
+        99
+      ],
+      "answers_by_view": {
+        "Global_3D": {
+          "temporal_trend": "remained stable",
+          "temporal_localization": "first half",
+          "temporal_comparison": "roughly equal in both halves",
+          "static_control_max": 40
+        },
+        "Drone1": {
+          "temporal_trend": "remained stable",
+          "temporal_localization": "first half",
+          "temporal_comparison": "higher in the first half",
+          "static_control_max": 38
+        },
+        "Drone2": {
+          "temporal_trend": "grew",
+          "temporal_localization": "first half",
+          "temporal_comparison": "higher in the second half",
+          "static_control_max": 39
+        },
+        "Drone3": {
+          "temporal_trend": "shrank",
+          "temporal_localization": "second half",
+          "temporal_comparison": "higher in the second half",
+          "static_control_max": 39
+        },
+        "Drone4": {
+          "temporal_trend": "shrank",
+          "temporal_localization": "second half",
+          "temporal_comparison": "higher in the first half",
+          "static_control_max": 40
+        },
+        "Drone5": {
+          "temporal_trend": "grew",
+          "temporal_localization": "second half",
+          "temporal_comparison": "higher in the second half",
+          "static_control_max": 39
+        },
+        "Drone6": {
+          "temporal_trend": "grew",
+          "temporal_localization": "second half",
+          "temporal_comparison": "higher in the second half",
+          "static_control_max": 39
+        },
+        "Drone7": {
+          "temporal_trend": "grew",
+          "temporal_localization": "second half",
+          "temporal_comparison": "higher in the second half",
+          "static_control_max": 39
+        },
+        "Drone8": {
+          "temporal_trend": "shrank",
+          "temporal_localization": "first half",
+          "temporal_comparison": "higher in the first half",
+          "static_control_max": 38
+        }
+      }
+    },
+    {
+      "clip_id": "clip_02",
+      "frame_range": [
+        100,
+        199
+      ],
+      "answers_by_view": {
+        "Global_3D": {
+          "temporal_trend": "remained stable",
+          "temporal_localization": "first half",
+          "temporal_comparison": "roughly equal in both halves",
+          "static_control_max": 40
+        },
+        "Drone1": {
+          "temporal_trend": "grew",
+          "temporal_localization": "first half",
+          "temporal_comparison": "higher in the first half",
+          "static_control_max": 37
+        },
+        "Drone2": {
+          "temporal_trend": "shrank",
+          "temporal_localization": "first half",
+          "temporal_comparison": "roughly equal in both halves",
+          "static_control_max": 39
+        },
+        "Drone3": {
+          "temporal_trend": "grew",
+          "temporal_localization": "first half",
+          "temporal_comparison": "roughly equal in both halves",
+          "static_control_max": 36
+        },
+        "Drone4": {
+          "temporal_trend": "grew",
+          "temporal_localization": "first half",
+          "temporal_comparison": "higher in the first half",
+          "static_control_max": 39
+        },
+        "Drone5": {
+          "temporal_trend": "shrank",
+          "temporal_localization": "first half",
+          "temporal_comparison": "roughly equal in both halves",
+          "static_control_max": 38
+        },
+        "Drone6": {
+          "temporal_trend": "shrank",
+          "temporal_localization": "first half",
+          "temporal_comparison": "higher in the second half",
+          "static_control_max": 38
+        },
+        "Drone7": {
+          "temporal_trend": "grew",
+          "temporal_localization": "second half",
+          "temporal_comparison": "higher in the second half",
+          "static_control_max": 39
+        },
+        "Drone8": {
+          "temporal_trend": "remained stable",
+          "temporal_localization": "first half",
+          "temporal_comparison": "roughly equal in both halves",
+          "static_control_max": 39
+        }
+      }
+    },
+    {
+      "clip_id": "clip_03",
+      "frame_range": [
+        200,
+        299
+      ],
+      "answers_by_view": {
+        "Global_3D": {
+          "temporal_trend": "remained stable",
+          "temporal_localization": "first half",
+          "temporal_comparison": "roughly equal in both halves",
+          "static_control_max": 40
+        },
+        "Drone1": {
+          "temporal_trend": "grew",
+          "temporal_localization": "second half",
+          "temporal_comparison": "higher in the second half",
+          "static_control_max": 35
+        },
+        "Drone2": {
+          "temporal_trend": "grew",
+          "temporal_localization": "first half",
+          "temporal_comparison": "higher in the first half",
+          "static_control_max": 40
+        },
+        "Drone3": {
+          "temporal_trend": "grew",
+          "temporal_localization": "first half",
+          "temporal_comparison": "higher in the second half",
+          "static_control_max": 37
+        },
+        "Drone4": {
+          "temporal_trend": "grew",
+          "temporal_localization": "second half",
+          "temporal_comparison": "roughly equal in both halves",
+          "static_control_max": 40
+        },
+        "Drone5": {
+          "temporal_trend": "shrank",
+          "temporal_localization": "second half",
+          "temporal_comparison": "roughly equal in both halves",
+          "static_control_max": 37
+        },
+        "Drone6": {
+          "temporal_trend": "shrank",
+          "temporal_localization": "first half",
+          "temporal_comparison": "roughly equal in both halves",
+          "static_control_max": 38
+        },
+        "Drone7": {
+          "temporal_trend": "shrank",
+          "temporal_localization": "first half",
+          "temporal_comparison": "roughly equal in both halves",
+          "static_control_max": 35
+        },
+        "Drone8": {
+          "temporal_trend": "grew",
+          "temporal_localization": "first half",
+          "temporal_comparison": "higher in the second half",
+          "static_control_max": 37
+        }
+      }
+    },
+    {
+      "clip_id": "clip_04",
+      "frame_range": [
+        300,
+        399
+      ],
+      "answers_by_view": {
+        "Global_3D": {
+          "temporal_trend": "remained stable",
+          "temporal_localization": "first half",
+          "temporal_comparison": "roughly equal in both halves",
+          "static_control_max": 40
+        },
+        "Drone1": {
+          "temporal_trend": "grew",
+          "temporal_localization": "first half",
+          "temporal_comparison": "higher in the first half",
+          "static_control_max": 35
+        },
+        "Drone2": {
+          "temporal_trend": "shrank",
+          "temporal_localization": "first half",
+          "temporal_comparison": "higher in the first half",
+          "static_control_max": 38
+        },
+        "Drone3": {
+          "temporal_trend": "remained stable",
+          "temporal_localization": "second half",
+          "temporal_comparison": "higher in the second half",
+          "static_control_max": 38
+        },
+        "Drone4": {
+          "temporal_trend": "shrank",
+          "temporal_localization": "second half",
+          "temporal_comparison": "higher in the second half",
+          "static_control_max": 40
+        },
+        "Drone5": {
+          "temporal_trend": "grew",
+          "temporal_localization": "second half",
+          "temporal_comparison": "higher in the second half",
+          "static_control_max": 39
+        },
+        "Drone6": {
+          "temporal_trend": "shrank",
+          "temporal_localization": "first half",
+          "temporal_comparison": "higher in the first half",
+          "static_control_max": 40
+        },
+        "Drone7": {
+          "temporal_trend": "shrank",
+          "temporal_localization": "first half",
+          "temporal_comparison": "higher in the first half",
+          "static_control_max": 35
+        },
+        "Drone8": {
+          "temporal_trend": "shrank",
+          "temporal_localization": "first half",
+          "temporal_comparison": "higher in the first half",
+          "static_control_max": 38
+        }
+      }
+    },
+    {
+      "clip_id": "clip_05",
+      "frame_range": [
+        400,
+        499
+      ],
+      "answers_by_view": {
+        "Global_3D": {
+          "temporal_trend": "remained stable",
+          "temporal_localization": "first half",
+          "temporal_comparison": "roughly equal in both halves",
+          "static_control_max": 40
+        },
+        "Drone1": {
+          "temporal_trend": "shrank",
+          "temporal_localization": "first half",
+          "temporal_comparison": "higher in the first half",
+          "static_control_max": 36
+        },
+        "Drone2": {
+          "temporal_trend": "grew",
+          "temporal_localization": "first half",
+          "temporal_comparison": "higher in the first half",
+          "static_control_max": 40
+        },
+        "Drone3": {
+          "temporal_trend": "grew",
+          "temporal_localization": "first half",
+          "temporal_comparison": "higher in the first half",
+          "static_control_max": 36
+        },
+        "Drone4": {
+          "temporal_trend": "grew",
+          "temporal_localization": "second half",
+          "temporal_comparison": "higher in the second half",
+          "static_control_max": 38
+        },
+        "Drone5": {
+          "temporal_trend": "shrank",
+          "temporal_localization": "second half",
+          "temporal_comparison": "higher in the second half",
+          "static_control_max": 37
+        },
+        "Drone6": {
+          "temporal_trend": "grew",
+          "temporal_localization": "second half",
+          "temporal_comparison": "higher in the second half",
+          "static_control_max": 40
+        },
+        "Drone7": {
+          "temporal_trend": "grew",
+          "temporal_localization": "second half",
+          "temporal_comparison": "higher in the second half",
+          "static_control_max": 39
+        },
+        "Drone8": {
+          "temporal_trend": "shrank",
+          "temporal_localization": "first half",
+          "temporal_comparison": "roughly equal in both halves",
+          "static_control_max": 40
+        }
+      }
+    },
+    {
+      "clip_id": "clip_06",
+      "frame_range": [
+        500,
+        599
+      ],
+      "answers_by_view": {
+        "Global_3D": {
+          "temporal_trend": "remained stable",
+          "temporal_localization": "first half",
+          "temporal_comparison": "roughly equal in both halves",
+          "static_control_max": 40
+        },
+        "Drone1": {
+          "temporal_trend": "grew",
+          "temporal_localization": "first half",
+          "temporal_comparison": "higher in the first half",
+          "static_control_max": 36
+        },
+        "Drone2": {
+          "temporal_trend": "remained stable",
+          "temporal_localization": "first half",
+          "temporal_comparison": "higher in the first half",
+          "static_control_max": 40
+        },
+        "Drone3": {
+          "temporal_trend": "shrank",
+          "temporal_localization": "first half",
+          "temporal_comparison": "higher in the first half",
+          "static_control_max": 39
+        },
+        "Drone4": {
+          "temporal_trend": "grew",
+          "temporal_localization": "first half",
+          "temporal_comparison": "roughly equal in both halves",
+          "static_control_max": 38
+        },
+        "Drone5": {
+          "temporal_trend": "grew",
+          "temporal_localization": "second half",
+          "temporal_comparison": "roughly equal in both halves",
+          "static_control_max": 38
+        },
+        "Drone6": {
+          "temporal_trend": "grew",
+          "temporal_localization": "first half",
+          "temporal_comparison": "higher in the second half",
+          "static_control_max": 38
+        },
+        "Drone7": {
+          "temporal_trend": "remained stable",
+          "temporal_localization": "first half",
+          "temporal_comparison": "higher in the second half",
+          "static_control_max": 37
+        },
+        "Drone8": {
+          "temporal_trend": "remained stable",
+          "temporal_localization": "second half",
+          "temporal_comparison": "higher in the second half",
+          "static_control_max": 39
+        }
+      }
+    },
+    {
+      "clip_id": "clip_07",
+      "frame_range": [
+        600,
+        699
+      ],
+      "answers_by_view": {
+        "Global_3D": {
+          "temporal_trend": "remained stable",
+          "temporal_localization": "first half",
+          "temporal_comparison": "roughly equal in both halves",
+          "static_control_max": 40
+        },
+        "Drone1": {
+          "temporal_trend": "shrank",
+          "temporal_localization": "second half",
+          "temporal_comparison": "higher in the second half",
+          "static_control_max": 38
+        },
+        "Drone2": {
+          "temporal_trend": "grew",
+          "temporal_localization": "second half",
+          "temporal_comparison": "roughly equal in both halves",
+          "static_control_max": 40
+        },
+        "Drone3": {
+          "temporal_trend": "shrank",
+          "temporal_localization": "first half",
+          "temporal_comparison": "higher in the first half",
+          "static_control_max": 37
+        },
+        "Drone4": {
+          "temporal_trend": "grew",
+          "temporal_localization": "first half",
+          "temporal_comparison": "higher in the second half",
+          "static_control_max": 39
+        },
+        "Drone5": {
+          "temporal_trend": "grew",
+          "temporal_localization": "first half",
+          "temporal_comparison": "roughly equal in both halves",
+          "static_control_max": 38
+        },
+        "Drone6": {
+          "temporal_trend": "grew",
+          "temporal_localization": "second half",
+          "temporal_comparison": "roughly equal in both halves",
+          "static_control_max": 38
+        },
+        "Drone7": {
+          "temporal_trend": "remained stable",
+          "temporal_localization": "first half",
+          "temporal_comparison": "higher in the second half",
+          "static_control_max": 35
+        },
+        "Drone8": {
+          "temporal_trend": "shrank",
+          "temporal_localization": "first half",
+          "temporal_comparison": "higher in the second half",
+          "static_control_max": 38
+        }
+      }
+    },
+    {
+      "clip_id": "clip_08",
+      "frame_range": [
+        700,
+        799
+      ],
+      "answers_by_view": {
+        "Global_3D": {
+          "temporal_trend": "remained stable",
+          "temporal_localization": "first half",
+          "temporal_comparison": "roughly equal in both halves",
+          "static_control_max": 40
+        },
+        "Drone1": {
+          "temporal_trend": "shrank",
+          "temporal_localization": "second half",
+          "temporal_comparison": "higher in the second half",
+          "static_control_max": 38
+        },
+        "Drone2": {
+          "temporal_trend": "shrank",
+          "temporal_localization": "first half",
+          "temporal_comparison": "roughly equal in both halves",
+          "static_control_max": 38
+        },
+        "Drone3": {
+          "temporal_trend": "remained stable",
+          "temporal_localization": "first half",
+          "temporal_comparison": "higher in the first half",
+          "static_control_max": 37
+        },
+        "Drone4": {
+          "temporal_trend": "shrank",
+          "temporal_localization": "second half",
+          "temporal_comparison": "higher in the first half",
+          "static_control_max": 39
+        },
+        "Drone5": {
+          "temporal_trend": "shrank",
+          "temporal_localization": "first half",
+          "temporal_comparison": "higher in the first half",
+          "static_control_max": 39
+        },
+        "Drone6": {
+          "temporal_trend": "grew",
+          "temporal_localization": "first half",
+          "temporal_comparison": "higher in the first half",
+          "static_control_max": 39
+        },
+        "Drone7": {
+          "temporal_trend": "grew",
+          "temporal_localization": "first half",
+          "temporal_comparison": "higher in the first half",
+          "static_control_max": 36
+        },
+        "Drone8": {
+          "temporal_trend": "grew",
+          "temporal_localization": "first half",
+          "temporal_comparison": "higher in the second half",
+          "static_control_max": 39
+        }
+      }
+    },
+    {
+      "clip_id": "clip_09",
+      "frame_range": [
+        800,
+        899
+      ],
+      "answers_by_view": {
+        "Global_3D": {
+          "temporal_trend": "remained stable",
+          "temporal_localization": "first half",
+          "temporal_comparison": "roughly equal in both halves",
+          "static_control_max": 40
+        },
+        "Drone1": {
+          "temporal_trend": "grew",
+          "temporal_localization": "second half",
+          "temporal_comparison": "higher in the first half",
+          "static_control_max": 37
+        },
+        "Drone2": {
+          "temporal_trend": "shrank",
+          "temporal_localization": "first half",
+          "temporal_comparison": "roughly equal in both halves",
+          "static_control_max": 39
+        },
+        "Drone3": {
+          "temporal_trend": "remained stable",
+          "temporal_localization": "first half",
+          "temporal_comparison": "higher in the first half",
+          "static_control_max": 35
+        },
+        "Drone4": {
+          "temporal_trend": "shrank",
+          "temporal_localization": "first half",
+          "temporal_comparison": "roughly equal in both halves",
+          "static_control_max": 39
+        },
+        "Drone5": {
+          "temporal_trend": "shrank",
+          "temporal_localization": "second half",
+          "temporal_comparison": "higher in the second half",
+          "static_control_max": 37
+        },
+        "Drone6": {
+          "temporal_trend": "shrank",
+          "temporal_localization": "second half",
+          "temporal_comparison": "higher in the second half",
+          "static_control_max": 40
+        },
+        "Drone7": {
+          "temporal_trend": "grew",
+          "temporal_localization": "first half",
+          "temporal_comparison": "roughly equal in both halves",
+          "static_control_max": 37
+        },
+        "Drone8": {
+          "temporal_trend": "shrank",
+          "temporal_localization": "first half",
+          "temporal_comparison": "higher in the second half",
+          "static_control_max": 38
+        }
+      }
+    },
+    {
+      "clip_id": "clip_10",
+      "frame_range": [
+        900,
+        999
+      ],
+      "answers_by_view": {
+        "Global_3D": {
+          "temporal_trend": "remained stable",
+          "temporal_localization": "first half",
+          "temporal_comparison": "roughly equal in both halves",
+          "static_control_max": 40
+        },
+        "Drone1": {
+          "temporal_trend": "grew",
+          "temporal_localization": "first half",
+          "temporal_comparison": "higher in the first half",
+          "static_control_max": 37
+        },
+        "Drone2": {
+          "temporal_trend": "shrank",
+          "temporal_localization": "first half",
+          "temporal_comparison": "higher in the first half",
+          "static_control_max": 40
+        },
+        "Drone3": {
+          "temporal_trend": "shrank",
+          "temporal_localization": "first half",
+          "temporal_comparison": "higher in the first half",
+          "static_control_max": 37
+        },
+        "Drone4": {
+          "temporal_trend": "grew",
+          "temporal_localization": "second half",
+          "temporal_comparison": "higher in the second half",
+          "static_control_max": 39
+        },
+        "Drone5": {
+          "temporal_trend": "grew",
+          "temporal_localization": "first half",
+          "temporal_comparison": "higher in the second half",
+          "static_control_max": 36
+        },
+        "Drone6": {
+          "temporal_trend": "remained stable",
+          "temporal_localization": "first half",
+          "temporal_comparison": "higher in the second half",
+          "static_control_max": 40
+        },
+        "Drone7": {
+          "temporal_trend": "shrank",
+          "temporal_localization": "first half",
+          "temporal_comparison": "higher in the second half",
+          "static_control_max": 39
+        },
+        "Drone8": {
+          "temporal_trend": "remained stable",
+          "temporal_localization": "second half",
+          "temporal_comparison": "roughly equal in both halves",
+          "static_control_max": 39
+        }
+      }
+    }
+  ]
+}
