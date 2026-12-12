@@ -222,19 +222,5 @@ python ml_pipeline/scripts/benchmark_csrnet_smoothing.py
 
 # 3. Evaluate 120B Raw VLM vs. 4B Metadata-Grounded LLM
 python ml_pipeline/scripts/benchmark_genai_qa.py
-```
 
----
-
-## Citation
-
-If you find this benchmark or analysis useful in your research, please cite:
-
-```bibtex
-@inproceedings{alam2026decoupling,
-  author    = {Md Mushir Alam},
-  title     = {Decoupling Count from Dynamics: Benchmarking Temporal Aerial Crowd Understanding with Neuro-Symbolic Grounding},
-  booktitle = {Proc. IEEE Conf.},
-  year      = {2026}
-}
 ```
